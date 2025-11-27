@@ -1,0 +1,3 @@
+NAMA    : Muhammad Baqir
+KELAS   : 4IA06
+NPM     : 51422000
